@@ -1,6 +1,6 @@
 ### Raspberry Pi
-**firenodejs** works on the Raspberry Pi. It works better on the Raspberry Pi 2. 
-[Raspbian Jessie is required](https://www.raspberrypi.org/downloads/raspbian/).
+To install  **firenodejs**, you must have pre-installed
+[Raspbian Jessie](https://www.raspberrypi.org/downloads/raspbian/).
 
 ### Raspberry Pi (512MB original)
 With the world moving on to Raspberry Pi 2 Model B and beyond, we can still use
