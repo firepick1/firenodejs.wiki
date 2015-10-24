@@ -1,1 +1,3 @@
-Welcome to the firenodejs wiki!
+Welcome to the **firenodejs** wiki!
+
+* [Install firenodejs REST server](Install)
