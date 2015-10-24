@@ -12,7 +12,7 @@ Things to note:
 * **nodejs** is installed as *nodejs* and not *node*, so the install script will create a *node* symlink. There is an historical "node" program that has nothing to do with *nodejs*, hence all this confusion. Raspian Jessie has solved this somewhat by omitting that historical "node" program.
 * **serialport** doesn't build on Raspberry Pi yet, so **firenodejs** fails over to the [FireStep command line interface (cli)](FireStep-CLI) which is installed automatically as part of **firenodejs**.
 
-[Installation](Install) takes under an hour, so patience is required.
+[Installation](Install) takes under an hour. Patience is required.
 
 ### Raspberry Pi 2 Model B
 The same [Raspbian Jessie](https://www.raspberrypi.org/downloads/raspbian/) that
