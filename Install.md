@@ -2,7 +2,7 @@
 You must have:
 
 * git
-* A [Linux operating system](https://github.com/firepick1/firenodejs)
+* [Linux](https://github.com/firepick1/firenodejs)
 
 ### Install
 Open up a console window (your home directory is fine). 
