@@ -14,7 +14,7 @@ cd firenodejs
 scripts/install.sh
 ```
 
-### Run
+### Try it
 Launch the *nodejs* web server:
 
 ```bash
@@ -25,6 +25,9 @@ Open up a browser to see the *firenodejs* web page. Here we assume that
 you have installed on a [[Raspberry Pi]]:
 
 * [http://raspberrypi:8080/](http://raspberrypi:8080/)
+
+The *firenodejs* server provides an up-to-date model of the FireStep controller:
+
 * [http://raspberrypi:8080/firestep/model](http://raspberrypi:8080/firestep/model)
 
 ### See Also
