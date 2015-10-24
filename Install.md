@@ -1,7 +1,7 @@
 ### Prerequisites
 You must have:
 
-* git
+* [git](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git)
 * [Linux](https://github.com/firepick1/firenodejs)
 
 ### Install
