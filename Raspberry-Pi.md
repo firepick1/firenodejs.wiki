@@ -1,5 +1,5 @@
 ### Prequisites
-* [Raspbian Jessie](https://www.raspberrypi.org/downloads/raspbian/)
+* [Raspbian Jessie](https://www.raspberrypi.org/downloads/raspbian/) is required.
 * Raspberry Pi Noir camera (recommended)
 * Raspberry Pi camera (optional)
 
