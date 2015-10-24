@@ -26,7 +26,7 @@ you have installed on a [[Raspberry Pi]]:
 
 * [http://raspberrypi:8080/](http://raspberrypi:8080/)
 
-The *firenodejs* server keeps an up-to-date model of the FireStep controller that
+The *firenodejs* server automatically maintains a model of the FireStep controller state that
 you can view quickly:
 
 * [http://raspberrypi:8080/firestep/model](http://raspberrypi:8080/firestep/model)
