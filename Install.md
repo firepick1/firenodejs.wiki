@@ -4,8 +4,6 @@ You must have:
 * git
 * A Linux operating system
 
-This code has been tested on:
-
 ### Installation 
 Open up a console window in an empty directory of your choice (your home directory is fine). 
 Note that installation may take up to 30m on a Raspberry Pi (have you considered a Raspberry Pi 2?):
