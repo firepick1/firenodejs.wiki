@@ -14,7 +14,7 @@ cd firenodejs
 scripts/install.sh
 ```
 
-### Try it
+### Play
 Launch the *nodejs* web server:
 
 ```bash
