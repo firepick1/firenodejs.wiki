@@ -1,6 +1,7 @@
-### Raspberry Pi
-To install  **firenodejs**, you must have pre-installed
-[Raspbian Jessie](https://www.raspberrypi.org/downloads/raspbian/).
+### Prequisites
+* [Raspbian Jessie](https://www.raspberrypi.org/downloads/raspbian/)
+* Raspberry Pi Noir camera (recommended)
+* Raspberry Pi camera (optional)
 
 ### Raspberry Pi (512MB original)
 With the world moving on to Raspberry Pi 2 Model B and beyond, we can still use
