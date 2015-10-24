@@ -1,6 +1,6 @@
 ### Prequisites
 * [Raspbian Jessie](https://www.raspberrypi.org/downloads/raspbian/) is required.
-* USB serial connection from Raspberry Pi to FireStep controller (shorter cables are better)
+* USB serial cable from Raspberry Pi to FireStep controller 
 * Raspberry Pi Noir camera (recommended)
 * Raspberry Pi camera (optional)
 
