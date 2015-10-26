@@ -21,5 +21,8 @@ runs on Raspberry Pi (original) works as expected on the Raspberry Pi 2.
 [Installation](Install) takes about 10 minutes.
 
 
+### See Also
+
+* [Raspberry-Pi Camera]
 
 
