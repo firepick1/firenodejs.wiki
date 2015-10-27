@@ -23,6 +23,6 @@ runs on Raspberry Pi (original) works as expected on the Raspberry Pi 2.
 
 ### See Also
 
-* [Raspberry-Pi Camera]
+* [Raspberry-Pi Camera][FAQ Raspberry Pi Camera]
 
 
