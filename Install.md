@@ -33,7 +33,7 @@ you can view quickly:
 
 The *firenodejs* server provides access to your Raspberry Pi camera:
 
-* http://raspberrypi:8080/firestep/camera/image.jpg
+* [[http://raspberrypi:8080/firestep/camera/image.jpg]]
 
 ### See Also
 
