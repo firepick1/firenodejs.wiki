@@ -6,7 +6,8 @@
 * Raspberry Pi camera (optional)
 
 ### Raspberry Pi (512MB original)
-The original Raspberry Pi 2 is solid and trusty.
+The original Raspberry Pi 2 is solid and trusty, even for
+lightweight computer vision processing.
 If you want faster processing, go with the Raspberry Pi 2 model B.
 However, The Raspberry Pi is everywhere, so let's use it!
 
@@ -22,10 +23,9 @@ Things to note:
 
 
 ### Raspberry Pi 2 Model B
-The Raspberry Pi 2 is the preferred Pi, mostly for your sanity
-(who likes to wait?).  The Pi 2 is much faster than the Pi,
-which is important because we want to use the Pi for computer
-vision processing as well.
+If you plan on doing medium duty computer vision processing, 
+you'll need the power of the Raspberry Pi 2, which has
+a faster CPU and twice as much memory as the original Pi.
 
 [Click here to install firenodejs in about 15 minutes](Install) 
 
