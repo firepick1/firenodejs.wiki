@@ -32,9 +32,11 @@ vision processing as well.
 The same [Raspbian Jessie](https://www.raspberrypi.org/downloads/raspbian/) that
 runs on Raspberry Pi (original) works as expected on the Raspberry Pi 2.
 
+* **nodejs** will be installed as *node*, which is its normal name
+* **serialport** will be used instead of the FireStep client
 
 ### See Also
 
-* [Raspberry-Pi Camera][FAQ Raspberry Pi Camera]
+* [Raspberry-Pi Camera](kAQ Raspberry Pi Camera)
 
 
