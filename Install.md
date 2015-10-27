@@ -35,9 +35,11 @@ The *firenodejs* server provides access to your Raspberry Pi camera:
 
 * [http://raspberrypi:8080/camera/image.jpg](http://raspberrypi:8080/camera/image.jpg)
 
+Congratulations! You're DONE. 
+
 ### See Also
 
-* [[Raspberry Pi]]
+* [Raspberry Pi instructions](Raspbery Pi)
 
 ### FAQ
 
