@@ -6,7 +6,7 @@
 * Raspberry Pi camera (optional)
 
 ### Raspberry Pi (512MB original)
-The original Raspberry Pi 2 is quite trusty but pokey.
+The original Raspberry Pi 2 is solid and trusty.
 If you want faster processing, go with the Raspberry Pi 2 model B.
 However, The Raspberry Pi is everywhere, so let's use it!
 
