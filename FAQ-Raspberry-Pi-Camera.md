@@ -1,3 +1,5 @@
+# FAQ: Why do we use the Raspberry Pi Camera?
+
 ### Pick-and-Place Vision
 The 5MP resolution of the Raspberry Pi Camera provides a wealth of information
 for pick-and-place (PnP) operation. Although humans love video, we will rely
