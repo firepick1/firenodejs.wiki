@@ -15,7 +15,8 @@ scripts/install.sh
 ```
 
 ### Play
-Launch the *nodejs* web server:
+Open up a console window in the `firenodejs` directory
+and let's launch **firenodejs**:
 
 ```bash
 node js/server.js
