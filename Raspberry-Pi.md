@@ -9,7 +9,7 @@ The original Raspberry Pi 2 is quite trusty but pokey.
 If you want faster processing, go with the Raspberry Pi 2 model B.
 However, The Raspberry Pi is everywhere, so let's use it!
 
-[Click here to install](Install) *firenodejs* in under an hour. Patience is required.
+[Click here to install firenodejs in about an hour](Install)
 
 ##### Details
 With the world moving on to Raspberry Pi 2 Model B and beyond, we can still use
@@ -26,7 +26,7 @@ The Raspberry Pi 2 is the preferred Pi, mostly for your sanity
 which is important because we want to use the Pi for computer
 vision processing as well.
 
-[Click here to install](Install) *firenodejs* in about 15 minutes. 
+[Click here to install firenodejs in about 15 minutes](Install) 
 
 ##### Details
 The same [Raspbian Jessie](https://www.raspberrypi.org/downloads/raspbian/) that
