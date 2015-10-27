@@ -5,6 +5,10 @@
 * Raspberry Pi camera (optional)
 
 ### Raspberry Pi (512MB original)
+The original Raspberry Pi 2 is quite trusty but pokey.
+If you want faster processing, go with the Raspberry Pi 2 model B.
+However, The Raspberry Pi is everywhere, so let's use it!
+
 [Click here to install](Install) takes under an hour. Patience is required.
 
 ##### Details
@@ -17,6 +21,11 @@ Things to note:
 
 
 ### Raspberry Pi 2 Model B
+The Raspberry Pi 2 is the preferred Pi, mostly for your sanity
+(who likes to wait?).  The Pi 2 is much faster than the Pi,
+which is important because we want to use the Pi for computer
+vision processing as well.
+
 [Click here to install](Install) takes about 15 minutes. 
 
 ##### Details
