@@ -1,9 +1,16 @@
 ### Prequisites
 * [Raspbian Jessie](https://www.raspberrypi.org/downloads/raspbian/) (required)
 * Ethernet connection to your Pi (required)
+* Raspberry Pi converted to headless mode (i.e., no desktop)
 * USB serial cable from Raspberry Pi to FireStep controller (required)
 * Raspberry Pi Noir camera (recommended)
 * Raspberry Pi camera (optional)
+
+##### Details
+
+* **Why headless?** we want to have all Raspberry Pi memory and CPU dedicated to serving
+**firenodejs**, which has compute intensive tasks both for motion control as 
+well as image processing.
 
 ### Raspberry Pi (512MB original)
 The original Raspberry Pi is solid and trusty, even for
@@ -38,6 +45,6 @@ runs on Raspberry Pi (original) works as expected on the Raspberry Pi 2.
 
 ### See Also
 
-* [Raspberry-Pi Camera](kAQ Raspberry Pi Camera)
+* [Raspberry-Pi Camera](FAQ Raspberry Pi Camera)
 
 
