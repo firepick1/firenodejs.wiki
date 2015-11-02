@@ -1,7 +1,7 @@
-### Overview
+### HTTP REST service
 The `/camera` REST service captures and returns images from designated camera.
 
-### HTTP REST protocol
+### Supported Protocols
 
 ##### :arrow_right: GET `/camera/model`
 Return JSON model describing default camera.
