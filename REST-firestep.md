@@ -25,3 +25,4 @@ The following URLs are reserved for future use as REST protocols
 
 ### See Also
 * [[REST-camera]]
+* [[REST-images]]
