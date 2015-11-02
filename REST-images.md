@@ -5,6 +5,9 @@ indexed by location.
 ### Supported Protocols
 
 ##### :arrow_right: GET `/images/default/image.jpg`
+##### :arrow_right: GET `/images/raspitstill/image.jpg`
+##### :arrow_right: GET `/images/video0/image.jpg`
+##### :arrow_right: GET `/images/video1/image.jpg`
 Return saved image of designated camera at current location.
 
 ##### :arrow_left: POST `/images/`*camera*`/image.jpg`
