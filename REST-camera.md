@@ -7,8 +7,8 @@ The `/camera` REST service captures and returns images from designated camera.
 
 Returns JSON for current camera model.
 
-##### HTTP GET `/camera/default/image.jpg`
-Captures and returns current image from default camera. Default camera is chosen 
+#### `/camera/default/image.jpg`
+**HTTP GET ** captures and returns current image from default camera. Default camera is chosen 
 from available cameras by precedence:
 
 1. **raspistill** has highest priority as a supported camera
