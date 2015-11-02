@@ -19,4 +19,4 @@ Execute JSON FireStep request and return JSON response.
 Return JSON array of most recent request/response pairs
 
 ### See Also
-* [[REST-Camera]]
+* [[REST-camera]]

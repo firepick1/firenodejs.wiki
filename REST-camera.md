@@ -1,5 +1,5 @@
-### HTTP REST service
-The `/camera` REST service captures and returns images from designated camera.
+### HTTP REST camera service
+The `/camera` REST service captures and returns images from designated cameras.
 
 ### Supported Protocols
 The following REST commands may fail with HTTP501 if the designated camera
@@ -33,3 +33,5 @@ The following URLs are reserved for future use as REST protocols
 * POST `/camera/video0/model`
 * POST `/camera/video1/model`
 
+### See Also
+* [[REST-firestep]]
