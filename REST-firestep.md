@@ -1,0 +1,22 @@
+### HTTP REST motion control service
+The `/firestep` REST service provides access to a 
+[FireStep motion controller](https://github.com/firepick1/FireStep/wiki)
+
+### Supported Protocols
+
+##### :arrow_right: GET `/firestep/model`
+Return JSON model of FireStep controller. JSON attributes include:
+
+* **isAvailable** is `true` when available
+* **mpo** is machine position
+* **id** is machine identification
+* etc.
+
+##### :arrow_left: POST `/firestep`
+Execute JSON FireStep request and return JSON response.
+
+##### :arrow_right: GET `/firestep/history`
+Return JSON array of most recent request/response pairs
+
+### See Also
+* [[REST-Camera]]
