@@ -1,4 +1,5 @@
-### REST `/camera` service
+### `/camera` REST service
+REST service that captures and returns images from designated camera.
 
 ##### HTTP GET `/camera/model`
 Returns JSON for current camera model.
