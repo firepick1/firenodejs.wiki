@@ -2,6 +2,8 @@
 The `/camera` REST service captures and returns images from designated camera.
 
 ### Supported Protocols
+The following REST commands may fail with HTTP501 if the designated camera
+is not available.
 
 ##### :arrow_right: GET `/camera/model`
 Return JSON model describing default camera.
