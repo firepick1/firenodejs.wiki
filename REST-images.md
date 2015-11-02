@@ -7,7 +7,7 @@ indexed by location.
 ##### :arrow_right: GET `/images/default/image.jpg`
 Return saved image of designated camera at current location.
 
-##### :arrow_left: POST `/images/'*camera*`/image.jpg`
+##### :arrow_left: POST `/images/`*camera*`/image.jpg`
 Capture and save designated camera image indexed by current location.
 
 ### Reserved Protocols
