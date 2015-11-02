@@ -28,11 +28,12 @@ Return saved image of designated camera at current location.
 ##### :arrow_right: GET `/images/video1/X1.001Y-2.002Z3.003.jpg`
 Return saved image of designated camera at designated location (1.001,-2.002,3.003).
 
-##### :arrow_left: POST `/images/default/image.jpg`
-##### :arrow_left: POST `/images/raspistill/image.jpg`
-##### :arrow_left: POST `/images/video0/image.jpg`
-##### :arrow_left: POST `/images/video1/image.jpg`
+##### :arrow_right: GET `/images/default/save`
+##### :arrow_right: GET `/images/raspistill/save`
+##### :arrow_right: GET `/images/video0/save`
+##### :arrow_right: GET `/images/video1/save`
 Capture and save designated camera image for current location.
+Return path to saved image.
 
 ### Reserved Protocols
 The following URLs are reserved for future use as REST protocols
