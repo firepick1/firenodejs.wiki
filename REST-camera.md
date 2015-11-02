@@ -3,11 +3,10 @@ The `/camera` REST service captures and returns images from designated camera.
 
 ### REST protocol
 
-* HTTP GET `/camera/model`
-
+##### :arrow-right: HTTP GET `/camera/model`
 Returns JSON for current camera model.
 
-#### `/camera/default/image.jpg`
+##### :arrow-right: HTTP GET `/camera/default/image.jpg`
 **HTTP GET ** captures and returns current image from default camera. Default camera is chosen 
 from available cameras by precedence:
 
