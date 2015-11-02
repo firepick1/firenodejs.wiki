@@ -7,8 +7,8 @@ The `/camera` REST service captures and returns images from designated camera.
 Return JSON model describing default camera.
 
 ##### :arrow_right: HTTP GET `/camera/default/image.jpg`
-Capture and return current image from default camera chosen
-from available cameras by precedence:
+Capture and return current image from default available camera chosen
+by precedence:
 
 1. **raspistill** has highest priority as a supported camera
 1. **video1** for `/dev/video1` (e.g., laptop remote USB camera)
@@ -17,7 +17,7 @@ from available cameras by precedence:
 ##### :arrow_right: HTTP GET `/camera/raspistill/image.jpg`
 Capture and return current image from Raspberry Pi camera 
 
-##### :arrow_right:HTTP GET `/camera/video0/image.jpg`
+##### :arrow_right: HTTP GET `/camera/video0/image.jpg`
 Capture and returns current image from `/dev/video0` camera
 
 ##### :arrow_right: HTTP GET `/camera/video1/image.jpg`
