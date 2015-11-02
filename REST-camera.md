@@ -1,5 +1,7 @@
-### `/camera` REST service
-REST service that captures and returns images from designated camera.
+### Overview
+The `/camera` REST service captures and returns images from designated camera.
+
+### REST protocol
 
 ##### HTTP GET `/camera/model`
 Returns JSON for current camera model.
