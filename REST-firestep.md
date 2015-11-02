@@ -5,7 +5,7 @@ The `/firestep` REST service provides access to a
 ### Supported Protocols
 
 ##### :arrow_right: GET `/firestep/model`
-Return JSON model of FireStep controller. JSON attributes include:
+Return JSON model of FireStep controller. Model attributes include:
 
 * **isAvailable** is `true` when available
 * **mpo** is machine position
@@ -17,6 +17,11 @@ Execute JSON FireStep request and return JSON response.
 
 ##### :arrow_right: GET `/firestep/history`
 Return JSON array of most recent request/response pairs
+
+### Reserved Protocols
+The following URLs are reserved for future use as REST protocols
+
+* POST `/firestep/model`
 
 ### See Also
 * [[REST-camera]]

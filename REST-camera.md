@@ -6,7 +6,9 @@ The following REST commands may fail with HTTP501 if the designated camera
 is not available.
 
 ##### :arrow_right: GET `/camera/model`
-Return JSON model describing default camera.
+Return JSON model describing default camera. Model attributes include:
+
+* **isAvailable** is `true` when available
 
 ##### :arrow_right: GET `/camera/default/image.jpg`
 Capture and return current image from default available camera chosen
