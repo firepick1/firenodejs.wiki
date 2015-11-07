@@ -30,8 +30,8 @@ the following optional attributes of the posted JSON object:
 
 ```JSON
 {
-    jog:10,
-    n:2
+    "jog":10,
+    "n":2
 }
 ```
 
@@ -53,10 +53,10 @@ the following optional attributes of the posted JSON object:
 
 ```JSON
 {
-    jog:10,
-    n:2,
-    z1:30,
-    z2:0
+    "jog":10,
+    "n":2,
+    "z1":30,
+    "z2":0
 }
 ```
 
