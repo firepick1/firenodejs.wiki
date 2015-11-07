@@ -40,7 +40,7 @@ Congratulations! You're DONE.
 
 ### See Also
 
-* [Raspberry Pi instructions](Raspbery Pi)
+* [Raspberry Pi instructions](Raspberry Pi)
 
 ### FAQ
 

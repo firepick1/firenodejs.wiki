@@ -3,6 +3,8 @@
 * Ethernet connection to your Pi (required)
 * Raspberry Pi converted to headless mode (i.e., no desktop)
 * USB serial cable from Raspberry Pi to FireStep controller (required)
+* `sudo apt-get install libopencv-dev`
+* [FireSight](https://github.com/firepick1/FireSight)
 * Raspberry Pi Noir camera (recommended)
 * Raspberry Pi camera (optional)
 
