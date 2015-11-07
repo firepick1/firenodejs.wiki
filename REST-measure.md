@@ -9,9 +9,9 @@ available if all the following supporting services are available:
 * [/firesight](REST-firesight)
 
 ### Supported Protocols
-Individual requests may return HTTP501 if resources are unavailable. The `default`
-in the REST urls can be replaced by any available camera (e.g., `raspistill`, `video0`,
-`video1`).
+Individual requests may return HTTP501 if resources are unavailable. The "default"
+in the REST urls designates a camera, and can be replaced by any 
+available camera (e.g., "raspistill", "video0", "video1").
 
 ##### :arrow_right: POST `/measure/default/jog-precision`
 Jog precision is defined to be the image offset associated with:
