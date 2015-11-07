@@ -7,7 +7,7 @@ The `/firestep` REST service provides access to a
 ##### :arrow_right: GET `/firestep/model`
 Return JSON model of FireStep controller. Model attributes include:
 
-* **isAvailable** is `true` when available
+* **available** is `true` when available
 * **mpo** is machine position
 * **id** is machine identification
 * etc.
