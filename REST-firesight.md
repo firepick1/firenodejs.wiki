@@ -31,6 +31,4 @@ The following URLs are reserved for future use as REST protocols
 * (tbd)
 
 ### See Also
-* [[REST-camera]]
-* [[REST-firestep]]
-* [[REST-images]]
+* [[REST-firenodejs]]

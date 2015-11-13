@@ -24,5 +24,4 @@ The following URLs are reserved for future use as REST protocols
 * POST `/firestep/model`
 
 ### See Also
-* [[REST-camera]]
-* [[REST-images]]
+* [[REST-firenodejs]]

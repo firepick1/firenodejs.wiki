@@ -36,5 +36,4 @@ The following URLs are reserved for future use as REST protocols
 * POST `/camera/video1/model`
 
 ### See Also
-* [[REST-firestep]]
-* [[REST-images]]
+* [[REST-firenodejs]]
