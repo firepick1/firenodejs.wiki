@@ -1,9 +1,5 @@
 <img src="https://github.com/firepick1/firenodejs/wiki/images/firenodejs-alpha.png" >
-<img src="/images/firenodejs-alpha.png" >
-<a href="https://github.com/firepick1/firenodejs/wiki">
-<img src="images/firenodejs-alpha.png" class="fn-inline-logo">
-</a>
-is a REST facade for vision-capable factory robots that integrates the following 
+A REST facade for vision-capable factory robots that integrates the following 
 individual REST services:
 
 <dl class="dl-horizontal">
@@ -33,7 +29,7 @@ individual REST services:
     </dd>
 </dl>
 
-<h4>Features</h4>
+<h3>Features</h3>
 Supported platforms:
 <ul>
 <li><a href="https://github.com/firepick1/firenodejs/wiki/Raspberry-Pi">Raspberry Pi: Model B, Model B+, Pi 2 Model B</a> with Raspbian/Jessie
@@ -45,6 +41,6 @@ Supported applications:
 <li> <a href=http://openpnp.org/>OpenPnP (planned)</a>
 </ul>
 
-<h4>Play now...</h4>
+<h3>Install</h3>
 
 * [Install firenodejs REST server](Install)
