@@ -1,7 +1,8 @@
 Welcome to the **firenodejs** wiki!
 
+<h4>Overview</h4>
 <a href="https://github.com/firepick1/firenodejs/wiki">
-<img src="img/firenodejs-alpha.png" class="fn-inline-logo">
+<img src="images/firenodejs-alpha.png" class="fn-inline-logo">
 </a>
 is a REST facade for vision-capable factory robots that integrates the following 
 individual REST services:
