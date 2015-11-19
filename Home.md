@@ -1,4 +1,5 @@
 <img src="images/firenodejs-alpha.png" >
+<img src="/images/firenodejs-alpha.png" >
 <a href="https://github.com/firepick1/firenodejs/wiki">
 <img src="images/firenodejs-alpha.png" class="fn-inline-logo">
 </a>
