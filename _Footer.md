@@ -1,1 +1,1 @@
-`firenodejs`&trade; _...webware for vision-capable factory robots_
+`firenodejs`&trade; _... DIY webware for vision-capable factory robots_
