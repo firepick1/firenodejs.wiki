@@ -12,7 +12,7 @@ Return service metadata
     "version":{"major":0,"minor":4,"patch":0},
     "camera":{"name":"video0","width":640,"height":480,"source":"/dev/video0","msCapture":1500,"available":true},
     "firesight":{"available":true,"version":"0.14.9"},
-    "firestep":{"available":false,"homed":false,"writes":0,"reads":0,"driver":"firestep"},
+    "firestep":{"available":false,"initialized":false,"writes":0,"reads":0,"driver":"firestep"},
     "images":{"available":true},
     "measure":{"available":true}
 }
