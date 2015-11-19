@@ -5,6 +5,10 @@
 * `firenodejs`&trade; is a stand-alone web application for measuring and calibrating vision-capable factory robots
 * `firenodejs`&trade; is a REST facade for applications such as <a href=http://openpnp.org/>OpenPnP (planned)</a>
 
+`firenodejs`&trade; is based on `nodejs`, and you can easily extend it to implement a
+custom web application for your own robot. You can also use `firenodejs`&trade; 
+REST services to extend your desktop applications to control remote factory robots.
+
 <h3>Services</h3>
 As a REST facade, `firenodejs`&trade; integrates the following individual REST services:
 
@@ -36,10 +40,11 @@ As a REST facade, `firenodejs`&trade; integrates the following individual REST s
 </dl>
 
 <h3>Install</h3>
-Currently, `firenodejs`&trade; is supported on Linux:
+To use `firenodejs`&trade;, you will need a factory robot (not included) connected by USB serial cables
+to a networked Linux computer.
+Click one of the following links to install `firenodejs`&trade;:
 <ul>
 <li><a href="https://github.com/firepick1/firenodejs/wiki/Raspberry-Pi">Raspberry Pi: Model B, Model B+, Pi 2 Model B</a> with Raspbian/Jessie
 <li><a href="https://github.com/firepick1/firenodejs/wiki/Install">other Linux platforms</a> with Debian 
 </ul>
 
-* [Install firenodejs REST server](Install)
