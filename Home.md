@@ -1,4 +1,5 @@
 <img src="https://github.com/firepick1/firenodejs/wiki/images/firenodejs-alpha.png" >
+<p>
 A REST facade for vision-capable factory robots that integrates the following 
 individual REST services:
 
