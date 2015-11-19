@@ -1,9 +1,8 @@
 <img src="https://github.com/firepick1/firenodejs/wiki/images/firenodejs-alpha.png" >
-<p>
-A REST facade for vision-capable factory robots:
+<i>A REST facade for vision-capable factory robots</i>
 
-1. `firenodejs`&trade; is a stand-alone web application for measuring and calibrating vision-capable factory robots
-1. `firenodejs`&trade; is a REST facade for applications such as <a href=http://openpnp.org/>OpenPnP (planned)</a>
+* `firenodejs`&trade; is a stand-alone web application for measuring and calibrating vision-capable factory robots
+* `firenodejs`&trade; is a REST facade for applications such as <a href=http://openpnp.org/>OpenPnP (planned)</a>
 
 <h3>Services</h3>
 As a REST facade, `firenodejs`&trade; integrates the following individual REST services:
