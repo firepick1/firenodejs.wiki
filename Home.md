@@ -2,9 +2,10 @@
 <p>
 A REST facade for vision-capable factory robots:
 
-1. `firenodejs`&trade; is a stand-alone web application for measurement and calibration of vision-capable factory robots
+1. `firenodejs`&trade; is a stand-alone web application for measuring and calibrating vision-capable factory robots
 1. `firenodejs`&trade; is a REST facade for applications such as <a href=http://openpnp.org/>OpenPnP (planned)</a>
 
+<h3>Services</h3>
 As a REST facade, `firenodejs`&trade; integrates the following individual REST services:
 
 <dl class="dl-horizontal">
