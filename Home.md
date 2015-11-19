@@ -1,7 +1,11 @@
 <img src="https://github.com/firepick1/firenodejs/wiki/images/firenodejs-alpha.png" >
 <p>
-A REST facade for vision-capable factory robots that integrates the following 
-individual REST services:
+A REST facade for vision-capable factory robots:
+
+1. `firenodejs`&trade; is a stand-alone web application for measurement and calibration of vision-capable factory robots
+1. `firenodejs`&trade; is a REST facade for applications such as <a href=http://openpnp.org/>OpenPnP (planned)</a>
+
+As a REST facade, `firenodejs`&trade; integrates the following individual REST services:
 
 <dl class="dl-horizontal">
     <dt><samp>/firenodejs</samp></dt>
@@ -30,18 +34,11 @@ individual REST services:
     </dd>
 </dl>
 
-<h3>Features</h3>
-Supported platforms:
+<h3>Install</h3>
+Currently, `firenodejs`&trade; is supported on Linux:
 <ul>
 <li><a href="https://github.com/firepick1/firenodejs/wiki/Raspberry-Pi">Raspberry Pi: Model B, Model B+, Pi 2 Model B</a> with Raspbian/Jessie
 <li><a href="https://github.com/firepick1/firenodejs/wiki/Install">other Linux platforms</a> with Debian 
 </ul>
-
-Supported applications:
-<ul>
-<li> <a href=http://openpnp.org/>OpenPnP (planned)</a>
-</ul>
-
-<h3>Install</h3>
 
 * [Install firenodejs REST server](Install)
