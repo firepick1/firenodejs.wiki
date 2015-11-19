@@ -9,6 +9,9 @@
 custom web application for your own robot. You can also use `firenodejs`&trade; 
 REST services to extend your desktop applications to control remote factory robots.
 
+`firenodejs`&trade; supports rotary delta robots in general. In particular, it is
+fully integrated with FirePick Delta.
+
 <h3>Services</h3>
 As a REST facade, `firenodejs`&trade; integrates the following individual REST services:
 
