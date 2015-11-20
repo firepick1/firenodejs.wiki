@@ -13,7 +13,7 @@ REST services to extend your desktop applications to control remote factory robo
 fully integrated with FirePick Delta.
 
 <a href="https://github.com/firepick1/firenodejs/wiki/images/firenodejs-ui.png" >
-<img src="https://github.com/firepick1/firenodejs/wiki/images/firenodejs-ui.png" height=300px >
+<img src="https://github.com/firepick1/firenodejs/wiki/images/firenodejs-ui.png" height=400px >
 </a>
 
 <h3>Services</h3>
