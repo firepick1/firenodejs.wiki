@@ -12,8 +12,8 @@ REST services to extend your desktop applications to control remote factory robo
 `firenodejs`&trade; supports rotary delta robots in general. In particular, it is
 fully integrated with FirePick Delta.
 
-<a href="https://github.com/firepick1/firenodejs/wiki/images/firenodejs-alpha.png" >
-<img src="https://github.com/firepick1/firenodejs/wiki/images/firenodejs-alpha.png" height=300px >
+<a href="https://github.com/firepick1/firenodejs/wiki/images/firenodejs-ui.png" >
+<img src="https://github.com/firepick1/firenodejs/wiki/images/firenodejs-ui.png" height=300px >
 </a>
 
 <h3>Services</h3>
