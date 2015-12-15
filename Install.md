@@ -5,12 +5,24 @@ You must have:
 * [Linux](https://github.com/firepick1/firenodejs)
 
 ### Install
-Open up a console window (your home directory is fine). 
+Open up a console window:
 
 ```bash
 cd ~
 git clone https://github.com/firepick1/firenodejs
 cd firenodejs
+scripts/install.sh
+```
+
+To expedite installation, make sure that you have hardwired ethernet
+for best speed. The install pulls in a lot of node modules.
+
+### Update
+Open up a console window: 
+
+```bash
+cd ~/firenodejs
+git pull
 scripts/install.sh
 ```
 
