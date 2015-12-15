@@ -5,7 +5,7 @@ You must have:
 * [Linux](https://github.com/firepick1/firenodejs)
 
 ### Install
-Open up a console window:
+To install firenodejs for the first time, open up a console window:
 
 ```bash
 cd ~
@@ -18,7 +18,7 @@ To expedite installation, make sure that you have hardwired ethernet
 for best speed. The install pulls in a lot of node modules.
 
 ### Update
-Open up a console window: 
+To update an installed firenodejs, open up a console window: 
 
 ```bash
 cd ~/firenodejs
