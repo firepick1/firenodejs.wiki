@@ -6,6 +6,8 @@ If successful, `MeasureGrid` will return the following statistics:
 * **angle** is the clockwise positive angle in degrees of the grid from horizontal
 * **cellSize** gives the pixel width and height of each cell in the grid
 
+<img src="https://github.com/firepick1/firenodejs/wiki/images/measureGrid.jpg" >
+
 ### Usage 
 *Verify Z-plane flatness.* If the camera is within 20mm of the 
 [printable calculation grid](http://firepick1.github.io/firenodejs/html/grid-mm-4.html), 
