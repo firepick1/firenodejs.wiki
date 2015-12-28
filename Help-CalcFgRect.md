@@ -19,7 +19,7 @@ calculate the minimum bounding rectangle of the part, which gives:
 * **angle** the CW angle in degrees of the longest side of the part bounding rectangle from horizontal
 * **points** the number of pixels in the part image
 
-### Example
+### Example; Detect text overlay
 **Background**
 <img src="https://github.com/firepick1/firenodejs/blob/dev/www/img/pcb.jpg"/>
 
@@ -36,4 +36,8 @@ calculate the minimum bounding rectangle of the part, which gives:
 * **angle** 2.2457
 * **points** 1775
 
+### Example: Detect dual-inline package
 
+<a href="https://github.com/firepick1/firenodejs/wiki/images/CalcFgRect.png" >
+<img src="https://github.com/firepick1/firenodejs/wiki/images/CalcFgRect.png" height=400px >
+</a>
