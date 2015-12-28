@@ -28,9 +28,9 @@ calculate the minimum bounding rectangle of the part, which gives:
 
 * **x** 323.471
 * **y** 65.7342
-* **width** 30.5843
-* **height** 145.516
-* **angle** -87.7543
+* **height** 30.5843
+* **width** 145.516
+* **angle** -2.2457
 * **points** 1775
 
 
