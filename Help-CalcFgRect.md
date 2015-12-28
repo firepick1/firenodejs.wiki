@@ -1,9 +1,12 @@
 ### Calculate Foreground Bounding Rectangle
 The foreground bounding rectangle is useful to determine the position
 and orientation of a part being held by the effector SMT nozzle.
-To calculate the bounding rectangle of a foreground object, we
-need a saved image at the same location without any part. The
-saved image is the background we subtract from the image with
+
+### Method
+We use the [calc-fg-rect.json](https://github.com/firepick1/firenodejs/blob/release/0.8/json/calc-fg-rect.json)
+FireSight pipeline to calculate the bounding rectangle of a foreground object.
+The FireSight pipeline requires a saved image at the same location without any part. The
+saved image is the background to subtract from the image with
 the part. Background subtraction removes image pixels that haven't
 changed, and ideally results in an image consisting only of the newly
 attached part. Given the newly attached part image, we can easily
