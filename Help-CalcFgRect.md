@@ -11,9 +11,9 @@ calculate the minimum bounding rectangle of the part, which gives:
 
 * **x** the pixel x-coordinate of the center of the bounding rectangle
 * **y** the pixel y-coordinate of the center of the bounding rectangle
-* **width** the width of the part in pixels
-* **height** the height of the part in pixels
-* **angle** the angle of the part in pixels
+* **length** is the size of the longest side of the part bounding rectangle in pixels
+* **width** is the size of the shortest side of the part bounding rectangle in pixels
+* **angle** the CW angle in degrees of the longest side of the part bounding rectangle from horizontal
 * **points** the number of pixels in the part image
 
 ### Example
@@ -28,9 +28,9 @@ calculate the minimum bounding rectangle of the part, which gives:
 
 * **x** 323.471
 * **y** 65.7342
-* **height** 30.5843
-* **width** 145.516
-* **angle** -2.2457
+* **width** 30.5843
+* **length** 145.516
+* **angle** 2.2457
 * **points** 1775
 
 
