@@ -13,7 +13,7 @@ printed on a label printer as a 0.5" image.
 <img src="https://github.com/firepick1/firenodejs/blob/dev/www/img/qr-waldo-50.png"/>
 
 ### Method
-We use the [read-qr.json](https://github.com/firepick1/firenodejs/json/blob/dev/read-qr.json)
+We use the [read-qr.json](https://github.com/firepick1/firenodejs/blob/dev/json/read-qr.json)
 FireSight pipeline to read a QR code using the current image from the selected
 camera. Pipeline output is a JSON array of recognized QR codes (if any).
 
