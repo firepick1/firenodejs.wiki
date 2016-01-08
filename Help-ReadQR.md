@@ -9,7 +9,7 @@ the selected camera. Here is the QR code used for testing
 firenodejs. It is 50 pixels square, which makes it easily
 printable on a label printer as a 0.5" image.
 
-**50x50 pixel QR code**
+**50x50 pixel QR code**<br>
 <img src="https://github.com/firepick1/firenodejs/blob/dev/www/img/qr-waldo-50.png"/>
 
 ### Method
