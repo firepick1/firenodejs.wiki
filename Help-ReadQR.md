@@ -10,7 +10,7 @@ firenodejs. It is 50 pixels square, which makes it easily
 printable on a label printer as a 0.5" image.
 
 **50x50 pixel QR code**
-<img src="https://github.com/firepick1/firenodejs/blob/dev/www/img/qr-waldo-50.jpg"/>
+<img src="https://github.com/firepick1/firenodejs/blob/dev/www/img/qr-waldo-50.png"/>
 
 ### Method
 We use the [read-qr.json](https://github.com/firepick1/firenodejs/blob/dev/read-qr.json)
