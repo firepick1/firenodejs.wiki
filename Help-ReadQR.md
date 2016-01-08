@@ -7,13 +7,13 @@ sizes. The [FireSight QRDecode](https://github.com/firepick1/FireSight/wiki/op-Q
 gives firenodejs the capability of reading QR codes seen by
 the selected camera. Here is the QR code used for testing
 firenodejs. It is 50 pixels square, which makes it easily
-printable on a label printer as a 0.5" image.
+printed on a label printer as a 0.5" image.
 
 **50x50 pixel QR code**<br>
 <img src="https://github.com/firepick1/firenodejs/blob/dev/www/img/qr-waldo-50.png"/>
 
 ### Method
-We use the [read-qr.json](https://github.com/firepick1/firenodejs/blob/dev/read-qr.json)
+We use the [read-qr.json](https://github.com/firepick1/firenodejs/json/blob/dev/read-qr.json)
 FireSight pipeline to read a QR code using the current image from the selected
 camera. Pipeline output is a JSON array of recognized QR codes (if any).
 
