@@ -25,7 +25,7 @@ camera. Pipeline output is a JSON array of recognized QR codes (if any).
 Lighting, sharpness and contrast are critical for proper QR code recognition.
 In addition, recognition improves as the QR code occupies more
 of the image. The following image was obtained after careful light adjustment
-and paper positioning. Even with these adjustments, the probability
+and paper positioning. Unfortunately, even with these adjustments, the probability
 of correct QR recognition is low.
 
 <a href="https://github.com/firepick1/firenodejs/blob/dev/www/img/qr-waldo-wiki.jpg"><img 
