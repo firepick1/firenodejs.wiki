@@ -31,7 +31,7 @@ Open up a console window in the `firenodejs` directory
 and let's launch **firenodejs**:
 
 ```bash
-node js/server.js
+scripts/startup.sh
 ```
 
 Open up a browser to see the *firenodejs* web page. Here we assume that
@@ -50,6 +50,18 @@ The *firenodejs* server provides access to your Raspberry Pi camera:
 
 Congratulations! You're DONE. 
 
+### (OPTIONAL) Launch firenodejs on computer startup
+Once you are comfortable launching firenodejs, you can 
+configure your computer to launch firenodejs automatically on startup.
+The exact command will differ by Linux system, but on Raspberry Pi,
+you can edit `/etc/rc.local` and add the following line:
+
+```bash
+sudo -u pi /home/pi/dev/firenodejs/scripts/startup.sh
+```
+
+Now, when you turn everything on, firenodejs will launch automatically.
+
 ### See Also
 
 * [Raspberry Pi instructions](Raspberry Pi)
@@ -61,5 +73,11 @@ There are many solutions to this problem. The ugliest solution (because root sho
 
 ```bash
 sudo node js/server.js
+```
+
+* **How do I kill all firenodejs processes?** Just run:
+
+```bash
+scripts/shutdown.sh
 ```
 
