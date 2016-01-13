@@ -54,11 +54,13 @@ Congratulations! You're DONE.
 Once you are comfortable launching firenodejs, you can 
 configure your computer to launch firenodejs automatically on startup.
 The exact command will differ by Linux system, but on Raspberry Pi,
-you can edit `/etc/rc.local` and add the following line:
+you can edit `/etc/rc.local` as root to add a line like the following:
 
 ```bash
 sudo -u pi /home/pi/dev/firenodejs/scripts/startup.sh
 ```
+
+NOTE: The example above assumes that you installed firenodejs in /home/pi/dev/firenodejs. Amend the command as necessary for your machine.
 
 Now, when you turn everything on, firenodejs will launch automatically.
 
