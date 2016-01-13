@@ -77,7 +77,7 @@ There are many solutions to this problem. The ugliest solution (because root sho
 sudo node js/server.js
 ```
 
-* **How do I kill all firenodejs processes?** Just run:
+* **How do I kill all firenodejs processes?** The following script will terminate all firenodejs processes:
 
 ```bash
 scripts/shutdown.sh
