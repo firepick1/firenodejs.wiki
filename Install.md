@@ -50,9 +50,18 @@ The *firenodejs* server provides access to your Raspberry Pi camera:
 
 Congratulations! You're DONE. 
 
-### (OPTIONAL) Launch firenodejs on computer startup
-Once you are comfortable launching firenodejs, you can 
-configure your computer to launch firenodejs automatically on startup.
+### Use Cases
+Once you are comfortable launching firenodejs, you can explore additional use cases.
+
+#### Command line options
+To see a list of available firenodejs command line options:
+
+```bash
+node js/server.js --help
+```
+
+#### Launch firenodejs on computer startup
+You can configure your computer to launch firenodejs automatically on startup.
 The exact command will differ by Linux system, but on Raspberry Pi,
 you can edit `/etc/rc.local` as root to add a line like the following:
 
@@ -63,6 +72,37 @@ sudo -u pi /home/pi/dev/firenodejs/scripts/startup.sh
 NOTE: The example above assumes that you installed firenodejs in /home/pi/dev/firenodejs. Amend the command as necessary for your machine.
 
 Now, when you turn everything on, firenodejs will launch automatically.
+
+#### Mock FireStep
+FireStep and real machines don't execute commands instantly. The real world just is that way.
+If you don't need a real machine and just want to exercise firenodejs by itself, you 
+can use a mock FireStep driver.
+
+* **mock-fpd** Rotary delta (FPD) mock FireStep driver
+```bash
+scripts/startup.sh --mock-fpd
+```
+
+* **mock-xyz** XYZ cartesian mock FireStep driver
+```bash
+scripts/startup.sh --mock-xyz
+```
+
+#### Logs, Maintenance and Debugging
+The startup.sh script appends nodejs output to `firenodejs.log`. If you want to see it on
+the console, launch a background job to echo log output to your screen:
+
+```bash
+tail -F firenodejs.log&
+```
+
+The log is normally terse. If you want more detailed information try this:
+
+```bash
+scripts/startup.sh --verbose
+```
+
+Browser logging is also available via the Javascript console. Most web browsers have "Developer Tools" (or similar feature) that allow you to see the Javascript console.
 
 ### See Also
 
