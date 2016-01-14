@@ -123,3 +123,10 @@ sudo node js/server.js
 scripts/shutdown.sh
 ```
 
+* **What about Apple Macintosh?** Macs are based on Unix, so it should (?) be possible to run firenodejs on a Mac,
+although Karl uses a ChromeBook and can't really help there...
+
+* **What about Microsoft Windows?** nodejs does run on Microsoft Windows, 
+and it should be feasible to eventually run firenodejs on Windows. 
+However, given quality of life issues, that is low priority. Perhaps in Karl's next lifetime,
+Windows won't exist and this won't be an issue.
