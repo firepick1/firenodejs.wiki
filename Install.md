@@ -57,7 +57,7 @@ Once you are comfortable launching firenodejs, you can explore additional use ca
 To see a list of available firenodejs command line options:
 
 ```bash
-node js/server.js --help
+./node js/server.js --help
 ```
 
 #### Launch firenodejs on computer startup
@@ -114,7 +114,7 @@ Browser logging is also available via the Javascript console. Most web browsers 
 There are many solutions to this problem. The ugliest solution (because root should never run a web server) is to do this:
 
 ```bash
-sudo node js/server.js
+sudo ./node js/server.js
 ```
 
 * **How do I kill all firenodejs processes?** The following script will terminate all firenodejs processes:
