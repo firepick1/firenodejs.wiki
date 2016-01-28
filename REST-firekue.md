@@ -7,7 +7,8 @@ firenodejs jobs or simply execute them automatically.
 #### Jobs
 A job is a JSON object with the following fields:
 
-* **id** The job identifier is a monotonic increasing integer provided by FireKue itself on when a job is added to the queue
+* **id** is a monotonic increasing integer provided by FireKue itself on when a job is added to the queue.
+* **type** is the job type (e.g., 'REST')
 
 #### Workers
 The FireKue architecture supports multiple <em>workers</em>:
