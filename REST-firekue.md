@@ -65,9 +65,9 @@ Returns stepped job status upon step completion:
 
 ```json
 {
-    progress: 1,
-    isBusy: false,
-    err: null,
+    "progress": 1,
+    "isBusy": false,
+    "err": null,
 }
 ```
 
