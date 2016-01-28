@@ -17,6 +17,7 @@ A job is a JSON object with the following fields:
  progress | provided by FireKue, progress is a number between 0 and 1. Jobs are done (i.e., complete or failed) when progress is 1.
  tStart | time when job started
  tEnd | time when job ended
+ isBusy | _true_ indicates that queue has more steps to be executed
 
 #### Workers
 The FireKue architecture supports multiple <em>workers</em>:
@@ -59,6 +60,16 @@ Execute a single job step:
 
 1. assign jobs to idle workers
 1. step each non-idle worker
+
+Returns stepped job status upon step completion:
+
+```json
+{
+    progress: 1,
+    isBusy: false,
+    err: null,
+}
+```
 
 ### Reserved protocols
 The following URLs are reserved for future use as REST protocols
