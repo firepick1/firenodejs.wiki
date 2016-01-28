@@ -18,6 +18,7 @@ A job is a JSON object with the following fields:
  tStart | time when job started
  tEnd | time when job ended
  isBusy | _true_ indicates that queue has more steps to be executed
+ err | Error object or null
 
 #### Workers
 The FireKue architecture supports multiple <em>workers</em>:
@@ -61,7 +62,7 @@ Execute a single job step:
 1. assign jobs to idle workers
 1. step each non-idle worker
 
-Returns stepped job status upon step completion:
+Returns queue execution status upon step completion:
 
 ```json
 {
