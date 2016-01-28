@@ -11,6 +11,12 @@ A job is a JSON object with the following fields:
  :----: | :----
  id | a monotonic increasing integer provided by FireKue itself on when a job is added to the queue.
  type | job type (e.g., 'REST')
+ state | inactive:pending execution; active:executing; complete:successful completion; failed:terminated with errors
+ data | data semantics depend on job type. For REST jobs, this will be an array of REST requests
+ result | result semantics depend on job type. For REST jobs, this will be an array of HTTP REST responses
+ progress | provided by FireKue, progress is a number between 0 and 1. Jobs are done (i.e., complete or failed) when progress is 1.
+ tStart | time when job started
+ tEnd | time when job ended
 
 #### Workers
 The FireKue architecture supports multiple <em>workers</em>:
@@ -25,35 +31,39 @@ which executes one or more REST requests that comprise a single RESTworker job.
 The following REST commands may fail with HTTP501 if the designated camera
 is not available.
 
-##### :arrow_right: POST `/firekue/job`
-Add a job to the queue.Return JSON model describing default camera. Model attributes include:
+##### :arrow_left: POST `/firekue/job`
+Add a job to the queue.
 
-* **available** is `true` when available
+##### :arrow_right: GET `/firekue/job/:id`
+Return job with given id.
 
-##### :arrow_right: GET `/camera/default/image.jpg`
-Capture and return current image from default available camera chosen
-by precedence:
+##### :arrow_left: DELETE `/firekue/job/id`
+Delete job with given id.
 
-1. **raspistill** has highest priority as a supported camera
-1. **video1** for `/dev/video1` (e.g., laptop remote USB camera)
-1. **video0** for `/dev/video0` (e.g., laptop built-in camera)
+##### :arrow_right: GET `/firekue/jobs/:from..:to/`
+##### :arrow_right: GET `/firekue/jobs/:from..:to/asc`
+##### :arrow_right: GET `/firekue/jobs/:from..:to/desc`
+##### :arrow_right: GET `/firekue/jobs/:state/:from..:to/`
+##### :arrow_right: GET `/firekue/jobs/:state/:from..:to/asc`
+##### :arrow_right: GET `/firekue/jobs/:state/:from..:to/desc`
+##### :arrow_right: GET `/firekue/jobs/:type/:state/:from..:to/desc`
+##### :arrow_right: GET `/firekue/jobs/:type/:state/:from..:to/`
+##### :arrow_right: GET `/firekue/jobs/:type/:state/asc/:from..:to/`
+##### :arrow_right: GET `/firekue/jobs/:type/:state/desc/:from..:to/`
+Return ordered array of job ids in the interval [from..to] with given job type and job state.
 
-##### :arrow_right: GET `/camera/raspistill/image.jpg`
-Capture and return current image from Raspberry Pi camera 
+### Execution Protocols
 
-##### :arrow_right: GET `/camera/video0/image.jpg`
-Capture and returns current image from `/dev/video0` camera
+##### :arrow_right: GET `/firekue/step`
+Execute a single job step:
 
-##### :arrow_right: GET `/camera/video1/image.jpg`
-Capture and return current image from `/dev/video1` camera
+1. assign jobs to idle workers
+1. step each non-idle worker
 
 ### Reserved protocols
 The following URLs are reserved for future use as REST protocols
 
-* POST `/camera/model`
-* POST `/camera/raspistill/model`
-* POST `/camera/video0/model`
-* POST `/camera/video1/model`
+* TBD
 
 ### See Also
 * [[REST-firenodejs]]
