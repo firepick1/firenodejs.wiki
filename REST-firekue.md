@@ -11,7 +11,7 @@ A job is a JSON object with the following fields:
  :----: | :----
  id | a monotonic increasing integer provided by FireKue itself on when a job is added to the queue.
  type | job type (e.g., 'REST')
- state | jobs can be _inactive_:pending execution; _active_:executing; _complete_:done successfully; _failed_:terminated with errors
+ state | Jobs can be _inactive_:pending execution; _active_:executing; _complete_:done successfully; _failed_:terminated with errors
  data | data semantics depend on job type. For REST jobs, this will be an array of REST requests
  result | result semantics depend on job type. For REST jobs, this will be an array of HTTP REST responses
  progress | provided by FireKue, progress is a number between 0 and 1. Jobs are done (i.e., complete or failed) when progress is 1.
@@ -25,7 +25,7 @@ The FireKue architecture supports multiple <em>workers</em>:
     <li>workers serialize execution and run one job at a time, step-by-step
 </ul>
 By default, FireKue supports a single worker, the <a href=https://github.com/firepick1/firenodejs/blob/dev/js/firekue/RESTworker.js>RESTworker</a>,
-which executes one or more REST requests that comprise a single RESTworker job.
+which executes one or more REST requests that comprise a single job of type 'REST'.
 
 ### Queueing Protocols
 The following REST commands may fail with HTTP501 if the designated camera
