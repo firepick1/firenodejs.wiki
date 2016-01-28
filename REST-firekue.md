@@ -11,7 +11,7 @@ A job is a JSON object with the following fields:
  :----: | :----
  id | a monotonic increasing integer provided by FireKue itself on when a job is added to the queue.
  type | job type (e.g., 'REST')
- state | _inactive_:pending execution; active:executing; complete:successful completion; failed:terminated with errors
+ state | _inactive_:pending execution; _active_:executing; _complete_:successful completion; _failed_:terminated with errors
  data | data semantics depend on job type. For REST jobs, this will be an array of REST requests
  result | result semantics depend on job type. For REST jobs, this will be an array of HTTP REST responses
  progress | provided by FireKue, progress is a number between 0 and 1. Jobs are done (i.e., complete or failed) when progress is 1.
