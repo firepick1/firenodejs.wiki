@@ -77,5 +77,14 @@ The following URLs are reserved for future use as REST protocols
 
 * TBD
 
+### Remote upload
+You can upload REST jobs using a shell script. To upload the 
+<a href=https://github.com/firepick1/firenodejs/blob/dev/json/testjob.json>testjob.json</a>o
+do this:
+
+```bash
+scripts/addjob.sh -h localhost json/testjob.json
+```
+
 ### See Also
 * [[REST-firenodejs]]
