@@ -3,8 +3,6 @@ The `/firesight` REST service processes saved/current images by location.
 It uses the [/image](REST-images) and [/firestep](REST-firestep) REST services.
 
 ### Supported Protocols
-Individual requests may return HTTP501 if resources are unavailable.
-
 ##### :arrow_right: GET `/firesight/default/image.jpg`
 ##### :arrow_right: GET `/firesight/raspistill/image.jpg`
 ##### :arrow_right: GET `/firesight/video0/image.jpg`
@@ -29,6 +27,16 @@ Return JSON object that defines the offset between two images.
 The following URLs are reserved for future use as REST protocols
 
 * (tbd)
+
+### Error handling
+Image processing is not guaranteed to succeed. For example, comparing the offset between
+the image of a squirrel and the image of the sun will almost surely fail. These are
+expected errors. Expected errors are handled with HTTP200 and null values for result
+fields having no data.
+
+Unexpected errors are handled by non HTTP200 status returns:
+* HTTP501 if resources are not implemented or unavailable (e.g.. FireSight is missing)
+* HTTP500 if an unexpected server error occurred
 
 ### See Also
 * [[REST-firenodejs]]
