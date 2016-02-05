@@ -91,3 +91,8 @@ step1();
 console.log("END\t: rest-demo.js");
 ```
 
+### Summary
+Using RestClient, you can orchestrate the behavior of one or more FPD(s),
+doing arbitrary calculations with the returned REST results.
+
+Have fun!
