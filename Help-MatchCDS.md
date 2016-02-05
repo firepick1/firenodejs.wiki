@@ -21,9 +21,9 @@ The `/firesight/match-cds` REST service will return a possibly empty
 JSON array of matched points. Each matched CDS will have the following
 information:
 
-* **x** the CDS marker pixel x-coordinate
-* **y** the CDS marker pixel y-coordinate 
-* **corr** is between 0 and 1, with 1 being "perfect match".
+* **x** the CDS marker pixel x-coordinate relative to left of image
+* **y** the CDS marker pixel y-coordinate relative to top of image
+* **corr** is match correlation, which is between 0 and 1, with 1 being "perfect match".
 
 ### Considerations
 * **Performance** Matching a small template across a whole camera image takes time. On a Raspberry Pi 2, finding CDS markers can take about 1.75 seconds (compare with calc-offset, which takes about 0.5seconds).
