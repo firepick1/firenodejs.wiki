@@ -1,7 +1,7 @@
 ### Overview
 [RestClient](https://github.com/firepick1/firenodejs/blob/master/js/RestClient.js)
-provide a small REST client that you can use to write JavaScript programs that
-control FPD remotely via REST. 
+is a small REST client that you can use to write JavaScript programs that
+control a firenodejs robot remotely via REST. 
 
 ### Example 
 [rest-demo.js](https://github.com/firepick1/firenodejs/blob/master/js/rest-demo.js)
