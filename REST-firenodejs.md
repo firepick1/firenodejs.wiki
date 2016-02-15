@@ -18,6 +18,9 @@ Return service metadata
 }
 ```
 
+##### :arrow_left: POST `/firenodejs/echo`
+Return posted data. Useful for `{"saying":"hello"}`
+
 ##### :arrow_left: POST `/firenodejs/sync`
 The REST sync service implements the 
 [Synchronizer.js](https://github.com/firepick1/firenodejs/blob/dev/www/js/shared/Synchronizer.js)
