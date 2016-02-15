@@ -18,6 +18,14 @@ Return service metadata
 }
 ```
 
+##### :arrow_left: POST `/firenodejs/sync`
+The REST sync service implements the 
+[Synchronizer.js](https://github.com/firepick1/firenodejs/blob/dev/www/js/shared/Synchronizer.js)
+synchronization protocol over REST. 
+Since this protocol supports direct synchronization of JSON data models as implemented,
+it is necessarily an internal protocol subject to arbitrary change
+and is therefore NOT supported as a public API.
+
 ### Reserved Protocols
 The following URLs are reserved for future use as REST protocols
 
