@@ -77,7 +77,7 @@ standard deviation, etc.).
 
 Notice that measured data is sparse (see gch). Sparse data is normal and happens whenever
 sampled data exceeds maximum error limits (i.e., **maxRMSE**). Although perfect data
-is always nice to have, if you just have a hole or too in your data, just click **Mend**.
+is always nice to have, if you just have a hole or too in your data, simply click **Mend**.
 The DeltaMesh often has enough information to interpolate missing data. You'll need to click
 **Mend** after scanning data.
 
