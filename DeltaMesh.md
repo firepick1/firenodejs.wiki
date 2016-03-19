@@ -1,6 +1,7 @@
 ### Overview
 The <a href=https://github.com/firepick1/firenodejs/blob/master/www/js/shared/DeltaMesh.js>DeltaMesh</a>
-is a tetrahedral mesh or <i>tetramesh</i>. Tetrameshes are used extensively for 3D modeling.
+is a <a href=https://en.wikipedia.org/wiki/Types_of_mesh#Tetrahedron>tetrahedral mesh</a>
+or <i>tetramesh</i>. Tetrameshes are used extensively for 3D modeling.
 A single tetrahedron provides linear interpolation of vertex data for any
 enclosed point via barycentric coordinate conversion. Therefore, a mesh of
 tetrahedra that fully spans a 3D volume can be used to interpolate data throughout
