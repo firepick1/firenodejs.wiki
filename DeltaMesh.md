@@ -62,6 +62,16 @@ standard deviation, etc.).
 <img src="https://github.com/firepick1/firenodejs/wiki/images/mesh-viewdata.png" height=300px >
 </a>
 
+Notice that measured data is sparse (see gch). Sparse data is normal and happens whenever
+sampled data exceeds maximum error limits (i.e., **maxRMSE**). Although perfect data
+is always nice to have, if you just have a hole or too in your data, just click **Mend**.
+The DeltaMesh often has enough information to interpolate missing data. You'll need to click
+**Mend** after scanning data.
+
+The other button is **CalcProps**, which you should click after mending the data. A mended,
+calculated DeltaMesh is ready for use. For example, you will have z-error data for correcting
+z-movements.
+
 ### ScanROI
 
 <a href="https://github.com/firepick1/firenodejs/wiki/images/mesh-scanroi.png" >
