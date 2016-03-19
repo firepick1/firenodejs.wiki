@@ -53,7 +53,7 @@ interpolate the z-error at any xyz within the DeltaMesh.
 
 ### Step #1. Scan 
 To populate the DeltaMesh with data, we need to scan vertices in the region of interest (ROI).
-You can scan a selected vertex or scan the entire ROI. Click **Scan**.
+You can scan a selected vertex or scan the entire ROI. Click **Scan** to select a scanning action.
 
 <a href="https://github.com/firepick1/firenodejs/wiki/images/mesh-scanroi.png" >
 <img src="https://github.com/firepick1/firenodejs/wiki/images/mesh-scanroi.png" height=300px >
@@ -85,3 +85,7 @@ The other button is **CalcProps**, which you should click after mending the data
 calculated DeltaMesh is ready for use. For example, you will have z-error data for correcting
 z-movements.
 
+### Step #3. Use DeltaMesh data
+Once the DeltaMesh is mended and calculated, it can be used to interpolate data in the calibration
+volume. For example, you can **MoveTo** a selected vertex at either the corrected z or the uncorrected
+z. 
