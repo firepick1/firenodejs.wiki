@@ -92,3 +92,11 @@ z-movements.
 Once the DeltaMesh is mended and calculated, it can be used to interpolate data in the calibration
 volume. For example, you can **MoveTo** a selected vertex at either the corrected z or the uncorrected
 z. 
+
+Here's the DeltaMesh chart of **ezw**, which is the z-error calculation based on GridCellW. Notice
+that the error is almost 2mm for some points. Also notice the bowl-shaped of the z-error shown in the
+chart.  
+
+<a href="https://github.com/firepick1/firenodejs/wiki/images/mesh-ezw.png" >
+<img src="https://github.com/firepick1/firenodejs/wiki/images/mesh-ezw.png" height=300px >
+</a>
