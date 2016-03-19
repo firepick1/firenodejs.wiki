@@ -4,7 +4,9 @@ is a <a href=https://en.wikipedia.org/wiki/Types_of_mesh#Tetrahedron>tetrahedral
 or <i>tetramesh</i>. Tetrameshes are used extensively for 
 <a href=http://www.iue.tuwien.ac.at/phd/cervenka/node14.html>3D modeling</a>.
 A single tetrahedron provides linear interpolation of vertex data for any
-enclosed point via barycentric coordinate conversion. Therefore, a mesh of
+enclosed point via 
+<a href=https://en.wikipedia.org/wiki/Barycentric_coordinate_system#Barycentric_coordinates_on_tetrahedra>barycentric coordinate conversion</a>. 
+Therefore, a mesh of
 tetrahedra that fully spans a 3D volume can be used to interpolate data throughout
 that volume. Tetrameshes can also be <i>refined</i> as necessary for greater
 interpolation resolution and therefore greater accuracy.
