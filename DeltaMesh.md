@@ -51,7 +51,20 @@ z-displacement errors:
 Finally, once we have z-errors at each DeltaMesh vertex, we use tetramesh math to
 interpolate the z-error at any xyz within the DeltaMesh.
 
-### View Mesh Data
+### Step #1. Scan 
+To populate the DeltaMesh with data, we need to scan vertices in the region of interest (ROI).
+You can scan a selected vertex or scan the entire ROI. Click **Scan**.
+
+<a href="https://github.com/firepick1/firenodejs/wiki/images/mesh-scanroi.png" >
+<img src="https://github.com/firepick1/firenodejs/wiki/images/mesh-scanroi.png" height=300px >
+</a>
+
+When data is scanned into the DeltaMesh, it shows up in the colored DeltaMesh chart (see above).
+The chart shows the currently selected property in one of two z-planes. The z-planes sandwich
+the scanned vertices and therefore define the 3D movement volume of maximum accuracy.
+Click on any vertex to see the information for that vertex or even **MoveTo** that vertex.
+
+### Step #2. View Mesh Data
 VIew DeltaMesh data using the <i>View Mesh Data</i> accordion. This table consists
 of columns whose headers are mnemonic abbreviations for vertex variables (e.g., "gcw" stands
 for "GridCellW"). Use a desktop computer to see tooltip explanations which may not display
@@ -71,10 +84,4 @@ The DeltaMesh often has enough information to interpolate missing data. You'll n
 The other button is **CalcProps**, which you should click after mending the data. A mended,
 calculated DeltaMesh is ready for use. For example, you will have z-error data for correcting
 z-movements.
-
-### ScanROI
-
-<a href="https://github.com/firepick1/firenodejs/wiki/images/mesh-scanroi.png" >
-<img src="https://github.com/firepick1/firenodejs/wiki/images/mesh-scanroi.png" height=300px >
-</a>
 
