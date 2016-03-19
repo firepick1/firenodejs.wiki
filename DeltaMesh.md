@@ -40,7 +40,7 @@ Measuring cell width and height is very helpful in calibrating the FPD movement 
 effector rises above the grid, the cell width and height shrink. From perspective geometry,
 we have a simple relationship:
 
-  ->PerspectiveRatio = &#x0394;z / &#x0394;GridCellW = &#x0394;z / &#x0394;GridCellH<-
+  -> PerspectiveRatio = &#x0394;z / &#x0394;GridCellW = &#x0394;z / &#x0394;GridCellH <-
 
 
 ### ScanROI
