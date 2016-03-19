@@ -32,8 +32,8 @@ A tetramesh is a just grid of tetrahedra vertices. For proper interpolation, all
 should have interpolable data. Such data can be either measured directly or calculated
 from the measured values. For example, we measure data such as the following for FPD:
 
-* **GridCellW** is the average horizontal separation of grid cells measured by [CalcGrid](Help-CalcGrid)
-* **GridCellH** is the average vertical separation of grid cells measured by [CalcGrid](Help-CalcGrid)
+* **GridCellW** is the average horizontal separation of grid cells measured by [CalcGrid](Help-CalcGrid) at a vertex
+* **GridCellH** is the average vertical separation of grid cells measured by [CalcGrid](Help-CalcGrid) at a vertex
 
 Measuring cell width and height is very helpful in calibrating the FPD movement in the z-direction
 (i.e., up/down). As the effector gets closer to the grid, the cells loom larger. As the 
@@ -42,10 +42,29 @@ we have a simple relationship:
 
   <p align="center">PerspectiveRatio = &#x0394;z / &#x0394;GridCellW = &#x0394;z / &#x0394;GridCellH</p>
 
+The perspective ratio lets us calculate the inconsistency of measured cell width/height values as
+z-displacement errors:
+
+* **ZErrorW** is the z-error calculated from **GridCellW** at a vertex
+* **ZErrorH** is the z-error calculated from **GridCellH** at a vertex
+
+Finally, once we have z-errors at each DeltaMesh vertex, we use tetramesh math to
+interpolate the z-error at any xyz within the DeltaMesh.
+
+### View Mesh Data
+VIew DeltaMesh data using the <i>View Mesh Data</i> accordion. This table consists
+of columns whose headers are mnemonic abbreviations for vertex variables (e.g., "gcw" stands
+for "GridCellW"). Use a desktop computer to see tooltip explanations which may not display
+on touch displays. Click on any column header for descriptive statistics (e.g., mean,
+standard deviation, etc.). 
+
+<a href="https://github.com/firepick1/firenodejs/wiki/images/mesh-viewdata.png" >
+<img src="https://github.com/firepick1/firenodejs/wiki/images/mesh-viewdata.png" height=300px >
+</a>
 
 ### ScanROI
 
 <a href="https://github.com/firepick1/firenodejs/wiki/images/mesh-scanroi.png" >
-<img src="https://github.com/firepick1/firenodejs/wiki/images/mesh-scanroi.png" height=400px >
+<img src="https://github.com/firepick1/firenodejs/wiki/images/mesh-scanroi.png" height=300px >
 </a>
 
