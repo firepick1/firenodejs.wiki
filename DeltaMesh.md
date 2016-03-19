@@ -32,8 +32,8 @@ A tetramesh is a just grid of tetrahedra vertices. For proper interpolation, all
 should have interpolable data. Such data can be either measured directly or calculated
 from the measured values. For example, we measure data such as the following for FPD:
 
-* **GridCellW** is the average horizontal separation of grid cells measured by [CalcGrid](Help-CalcGrid]
-* **GridCellH** is the average vertical separation of grid cells measured by [CalcGrid](Help-CalcGrid]
+* **GridCellW** is the average horizontal separation of grid cells measured by [CalcGrid](Help-CalcGrid)
+* **GridCellH** is the average vertical separation of grid cells measured by [CalcGrid](Help-CalcGrid)
 
 Measuring cell width and height is very helpful in calibrating the FPD movement in the z-direcxtion
 (i.e., up/down). As the effector gets closer to the grid, the cells loom larger. As the 
