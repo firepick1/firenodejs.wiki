@@ -35,12 +35,12 @@ from the measured values. For example, we measure data such as the following for
 * **GridCellW** is the average horizontal separation of grid cells measured by [CalcGrid](Help-CalcGrid)
 * **GridCellH** is the average vertical separation of grid cells measured by [CalcGrid](Help-CalcGrid)
 
-Measuring cell width and height is very helpful in calibrating the FPD movement in the z-direcxtion
+Measuring cell width and height is very helpful in calibrating the FPD movement in the z-direction
 (i.e., up/down). As the effector gets closer to the grid, the cells loom larger. As the 
-effector rises above the grid, the cell width and height shrinks. From perspective geometry,
+effector rises above the grid, the cell width and height shrink. From perspective geometry,
 we have a simple relationship:
 
-  PerspectiveRatio = &#x0394;z / &#x0394;GridCellW = &#x0394;z / &#x0394;GridCellH
+  <center>PerspectiveRatio = &#x0394;z / &#x0394;GridCellW = &#x0394;z / &#x0394;GridCellH</center>
 
 
 ### ScanROI
