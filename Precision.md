@@ -23,7 +23,7 @@ This XYPrecision chart reveals that the robot in question, a FirePick Delta (FPD
 has an average precision of &#x03bc;=0.085mm (good!) but has some
 shaky, imprecise spots indicated by the darker shades of brown.
 The precision error at these imprecise vertexes exceeds 0.8mm (bad!).
-Given this chart, an operator would have the following options:
+Given this chart, you would have the following options:
 
 * avoid imprecise area for PnP
 * only place SMT parts with large pads separated widely (e.g., large resistors)
@@ -43,7 +43,8 @@ We use Firenodejs&trade; to measure precision at each [[DeltaMesh]] vertex in
 the region of interest (ROI) as follows:
 
 * Phase 1. Establish position baseline
-* Phase 2. Calculate XYPrecision v.v. baseline
+* Phase 2. Return to each vertex to calculate image offset v.v. baseline
+* Phase 3. Calculate XYPrecision at each vertex
 
 Phase 1 captures baseline images at each DeltaMesh vertex and only needs to
 be repeated if the saved images are cleared (which happens on system shutdown).
@@ -55,9 +56,9 @@ Precision decreases as the image offset increases.
 ### Phase 1. Establish position baseline 
 We first establish a position baseline by capturing images of the 4mm calibration
 grid at each DeltaMesh ROI vertex.
-Phase 1 takes about 30m and only needs to be repeated for precision measurement
-if the processor has rebooted. Since the image store is in RAM disk,
-all images are cleared when the system shuts down.
+Phase 1 takes about 30m and only needs to be repeated if the 
+saved baseline RAM disk images
+are lost, which happens whenever the system shuts down.
 
 <a href="https://github.com/firepick1/firenodejs/wiki/images/SaveROI-images.png" >
 <img src="https://github.com/firepick1/firenodejs/wiki/images/SaveROI-images.png" height=200px >
@@ -67,8 +68,26 @@ all images are cleared when the system shuts down.
 1. Click <i>Save camera ROI images</i> to create FireKue jobs
 1. Run FireKue jobs (about 30m)
 
-#### Phase 2. Calculate XYPrecision v.v. baseline
-1. Move effector to DeltaMesh ROI vertex with saved image
-1. Use [CalcOffset](REST-firesight) to calculate image xy-offset from baseline
-1. Use [CalcGrid](REST-firestight) to calculate mm precision
+### Phase 2. Calculate XYPrecision v.v. baseline
+With the baseline images stored in RAM disk, we can now reposition the 
+effector camera to each DeltaMesh vertex and compare the offset.
+
+<a href="https://github.com/firepick1/firenodejs/wiki/images/ScanROI.png" >
+<img src="https://github.com/firepick1/firenodejs/wiki/images/ScanROI.png" height=200px >
+</a>
+
+1. Click <i>Scan all vertices in ROI</i> to create FireKue jobs
+1. Run FireKue jobs (about 30m)
+
+ScanROI generates raw data that needs to be cleaned up and processed. For that,
+we go on to Phase 3.
+
+### Phase 3. Calculate XYPrecision at each vertex
+The data gathered by ScanROI will have gaps were data error exceeds maxRMSE tolerance
+or was simply not measurable (e.g., camera error). To address this, we **Mend** the data
+before calculating XYPrecision:
+
+<a href="https://github.com/firepick1/firenodejs/wiki/images/Mend-CalcProps.png" >
+<img src="https://github.com/firepick1/firenodejs/wiki/images/Mend-CalcProps.png" height=200px >
+</a>
 
