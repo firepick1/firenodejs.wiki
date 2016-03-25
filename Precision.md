@@ -13,9 +13,19 @@ The default XYTolerance is 0.2mm:
 <img src="https://github.com/firepick1/firenodejs/wiki/images/XYPrecision.png" height=200px >
 </a>
 
-The XYPrecision chart reveals that this robot, a FirePick Delta (FPD), 
-is mostly precise within 0.2mm but has some shaky spots indicated by the
-darker shades of brown.
+This XYPrecision chart reveals that the robot in question, a FirePick Delta (FPD), 
+has an average precision of 0.085mm (good!) but has some
+shaky, imprecise spots indicated by the darker shades of brown.
+The precision error at these imprecise vertexes exceeds 0.8mm (bad!).
+Given this chart, an operator would have the following options:
+
+* avoid imprecise area for PnP
+* only place SMT parts with large pads separated widely (e.g., large resistors)
+* address the imprecision by replacing or fixing imprecise joints
+
+Precision measurement is a diagnostic tool. It does not fix anything or
+calibrate anything. Precision measurement simply evaluates your robot
+so that you can determine the envelope of utility.
 
 ### Method 
 
