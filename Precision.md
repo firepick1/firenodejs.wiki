@@ -39,19 +39,33 @@ precision, the better idea you will have about your robot's capabilities.
 
 ### Method 
 
-Firenodejs&trade; measures precision at each [[DeltaMesh]] vertex in
+We use Firenodejs&trade; to measure precision at each [[DeltaMesh]] vertex in
 the region of interest (ROI) as follows:
 
-#### Phase 1. Establish position baseline 
+* Phase 1. Establish position baseline
+* Phase 2. Calculate XYPrecision v.v. baseline
+
+Phase 1 captures baseline images at each DeltaMesh vertex and only needs to
+be repeated if the saved images are cleared (which happens on system shutdown).
+Phase 2 uses CalcOffset to compare other images taken at the same vertex
+with the baseline image for that vertex. An image offset of (0,0) is ideal, since
+it indicates the robot returned to exactly the same position as the baseline image.
+Precision decreases as the image offset increases.
+
+### Phase 1. Establish position baseline 
 We first establish a position baseline by capturing images of the 4mm calibration
 grid at each DeltaMesh ROI vertex.
 Phase 1 takes about 30m and only needs to be repeated for precision measurement
 if the processor has rebooted. Since the image store is in RAM disk,
 all images are cleared when the system shuts down.
 
+<a href="https://github.com/firepick1/firenodejs/wiki/images/SaveROI-images.png" >
+<img src="https://github.com/firepick1/firenodejs/wiki/images/SaveROI-images.png" height=200px >
+</a>
+
 1. Place and secure 4mm calibration grid under effector camera.
-1. Move effector to DeltaMesh ROI vertex
-1. Save current camera image at vertex in the [image store](REST-images)
+1. Click <i>Save camera ROI images</i> to create FireKue jobs
+1. Run FireKue jobs (about 30m)
 
 #### Phase 2. Calculate XYPrecision v.v. baseline
 1. Move effector to DeltaMesh ROI vertex with saved image
