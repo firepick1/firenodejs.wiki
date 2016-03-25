@@ -93,4 +93,13 @@ before calculating XYPrecision with **CalcProps**:
 
 1. Click **Mend**
 1. Click **CalcProps** and wait about a minute (it's thinking!)
-1. Select XYPrecision in the chart view and check for...icky brown spots.
+1. Select XYPrecision in the chart view and check for "icky brown spots".
+
+### Summary
+When experimenting with non-cartesian machine topologies, you will probably be dealing
+with non-linear movement where an individual stepper movement may affect multiple
+workspace coordinates. Firenodejs&trade; gives you a set of tools to tackle the
+non-linear challenges of your robot. In particular, you'll need to measure 
+and establish precision well before working on accuracy. Precision provides
+the foundation for the success of your factory robot.
+
