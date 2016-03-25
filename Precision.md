@@ -2,17 +2,22 @@
 <a href=https://en.wikipedia.org/wiki/Accuracy_and_precision>Precision</a> 
 is a measure of <a href=https://en.wikipedia.org/wiki/Reproducibility>reproducibility</a>.
 Precision is a prerequisite for accuracy. Without precision, a robot is
-as useful as a neurosurgeon with hand tremors. 
+as useful as a neurosurgeon with severe hand tremors. 
 
 Firenodejs&trade; measures XY precision using the [[DeltaMesh]]. 
 Here, we display XYPrecision with the <i>tolerance palette</i>,
 which uses brown shades to indicate values that exceed a desired tolerance.
 The default XYTolerance is 0.2mm:
 
-<a href="https://github.com/firepick1/firenodejs/wiki/images/XYPrecision.png" >
-<img src="https://github.com/firepick1/firenodejs/wiki/images/XYPrecision.png" height=200px >
+<a href="https://github.com/firepick1/firenodejs/wiki/images/XYPrecision-lvl0.png" >
+<img src="https://github.com/firepick1/firenodejs/wiki/images/XYPrecision-lvl0.png" height=200px >
+</a>
+<a href="https://github.com/firepick1/firenodejs/wiki/images/XYPrecision-lvl1.png" >
+<img src="https://github.com/firepick1/firenodejs/wiki/images/XYPrecision-lvl1.png" height=200px >
 </a>
 
+Since the DeltaMesh is 3D, this XYPrecision chart has two layers. Layer0 is about
+over 3mm below Layer1.
 This XYPrecision chart reveals that the robot in question, a FirePick Delta (FPD), 
 has an average precision of 0.085mm (good!) but has some
 shaky, imprecise spots indicated by the darker shades of brown.
