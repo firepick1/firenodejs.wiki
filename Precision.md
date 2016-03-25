@@ -6,7 +6,8 @@ as useful as a neurosurgeon with severe hand tremors.
 
 Firenodejs&trade; measures XY precision using the [[DeltaMesh]]. 
 Here, we display XYPrecision with the <i>tolerance palette</i>,
-which uses brown shades to indicate values that exceed the XYTolerance (default 0.2mm).
+which uses brown shades to indicate XYPrecision values that 
+exceed the XYTolerance (default 0.2mm).
 
 <a href="https://github.com/firepick1/firenodejs/wiki/images/XYPrecision-lvl0.png" >
 <img src="https://github.com/firepick1/firenodejs/wiki/images/XYPrecision-lvl0.png" height=200px >
@@ -33,6 +34,8 @@ calibrate anything. Precision measurement simply evaluates your robot
 so that you can determine the envelope of utility.
 For a new and untried robot, you should measure precision at different
 times of the day, since temperatures changes affect precision.
+Also, since the precision measurement is statistical, the more you measure
+precision, the better idea you will have about your robot's capabilities.
 
 ### Method 
 
