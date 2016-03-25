@@ -16,10 +16,11 @@ The default XYTolerance is 0.2mm:
 <img src="https://github.com/firepick1/firenodejs/wiki/images/XYPrecision-lvl1.png" height=200px >
 </a>
 
-Since the DeltaMesh is 3D, this XYPrecision chart has two layers. Layer0 is about
-over 3mm below Layer1.
+Since the DeltaMesh is 3D, this XYPrecision chart has two layers. Z-layer 0 is shown on the left and
+z-layer 1 is shown on the right. Layer 1 is about 3mm higher than layer 1.
+
 This XYPrecision chart reveals that the robot in question, a FirePick Delta (FPD), 
-has an average precision of 0.085mm (good!) but has some
+has an average precision of &#x03bc;=0.085mm (good!) but has some
 shaky, imprecise spots indicated by the darker shades of brown.
 The precision error at these imprecise vertexes exceeds 0.8mm (bad!).
 Given this chart, an operator would have the following options:
