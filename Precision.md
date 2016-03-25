@@ -85,9 +85,12 @@ we go on to Phase 3.
 ### Phase 3. Calculate XYPrecision at each vertex
 The data gathered by ScanROI will have gaps were data error exceeds maxRMSE tolerance
 or was simply not measurable (e.g., camera error). To address this, we **Mend** the data
-before calculating XYPrecision:
+before calculating XYPrecision with **CalcProps**:
 
 <a href="https://github.com/firepick1/firenodejs/wiki/images/Mend-CalcProps.png" >
 <img src="https://github.com/firepick1/firenodejs/wiki/images/Mend-CalcProps.png" height=200px >
 </a>
 
+1. Click **Mend**
+1. Click **CalcProps** and wait about a minute (it's thinking!)
+1. Select XYPrecision in the chart view and check for...icky brown spots.
