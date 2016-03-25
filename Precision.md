@@ -32,6 +32,8 @@ Given this chart, an operator would have the following options:
 Precision measurement is a diagnostic tool. It does not fix anything or
 calibrate anything. Precision measurement simply evaluates your robot
 so that you can determine the envelope of utility.
+For a new and untried robot, you should measure precision at different
+times, since temperatures will change over a day.
 
 ### Method 
 
