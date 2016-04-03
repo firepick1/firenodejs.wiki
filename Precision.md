@@ -129,7 +129,8 @@ Here is an example of good precision. Note the statistics in the upper left corn
 </a>
 
 If your machine has a "sticky effector rod", movement will be erratic and imprecise. The image
-below was taken just before the one above, and was used to diagnose a sticky effector rod.
+below was taken just before the one above, and was used to diagnose a sticky effector rod. 
+In this case, the simple application of silicon spray improved precision.
 
 <a href="https://github.com/firepick1/firenodejs/wiki/images/sticky-precision.png" >
 <img src="https://github.com/firepick1/firenodejs/wiki/images/sticky-precision.png" height=200px >
