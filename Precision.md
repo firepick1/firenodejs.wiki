@@ -53,6 +53,30 @@ with the baseline image for that vertex. An image offset of (0,0) is ideal, sinc
 it indicates the robot returned to exactly the same position as the baseline image.
 Precision decreases as the image offset increases.
 
+### Prerequisites
+To set up your factory robot for measuring precision, we need to print out the
+4mm precision measurement grid and secure it firmly to the bed so that it does not
+move. Removable tape works well.
+
+In addition, we need to choose the proper z-height for measurement. If the camera is 
+too high, resolution will be poor. If the camera is too low we decrease the useful
+depth of field. 
+
+1. Open the /camera accordion and click `more...`
+1. Click on `Calibration Grid` and print out grid
+1. Place and secure 4mm calibration grid under effector camera, centered and aligned to the bed edges.
+1. Open the /camera accordion and select the effector camera
+1. Open the /firestep accordion and jog the effector till a 6x6 cell section of the 4mm grid fills the camera image.
+1. Adjust the effector camera focus so that the grid is in focus. Some blurriness is fine if you need to stretch the depth of field to handle "high-altitude" images for other uses.
+1. Open the /mesh accordion and set the zMin coordinate of your DeltaMesh to match the Z-coordinate where the 6x6 cell section of the 4mm grid fills the camera image.
+1. Set the region of interest width and height to "something reasonable" (e.g., 180mmx180mm). If you have a Delta robot, note that _precision is worse at the extreme range of motion_.
+1. Set the number of zPlanes to 7. Higher values gather more data. Lower values gather less data in less time. This is the total number of zPlanes in the tetrahedron. We only use the bottom two.  
+1. Click Apply to save your DeltaMesh configuration.
+
+<a href="https://github.com/firepick1/firenodejs/wiki/images/mesh-config.png" >
+<img src="https://github.com/firepick1/firenodejs/wiki/images/mesh-config.png" height=200px >
+</a>
+
 ### Phase 1. Establish position baseline 
 We first establish a position baseline by capturing images of the 4mm calibration
 grid at each DeltaMesh ROI vertex.
@@ -64,7 +88,7 @@ are lost, which happens whenever the system shuts down.
 <img src="https://github.com/firepick1/firenodejs/wiki/images/SaveROI-images.png" height=200px >
 </a>
 
-1. Place and secure 4mm calibration grid under effector camera.
+1. In the /mesh accordion, click `more...`, then `Reset` to clear grid data
 1. Click <i>Save camera ROI images</i> to create FireKue jobs
 1. Run FireKue jobs (about 30m)
 
@@ -94,6 +118,25 @@ before calculating XYPrecision with **CalcProps**:
 1. Click **Mend**
 1. Click **CalcProps** and wait about a minute (it's thinking!)
 1. Select XYPrecision in the chart view and check for "icky brown spots".
+
+### Analyzing Results
+By definition if your machine is precise, it will return to the same location.
+This means that ideally you should see 0 pixel offset when returning to the same location.
+Here is an example of good precision. Note the statistics in the upper left corner.
+
+<a href="https://github.com/firepick1/firenodejs/wiki/images/good-precision.png" >
+<img src="https://github.com/firepick1/firenodejs/wiki/images/good-precision.png" height=200px >
+</a>
+
+If your machine has a "sticky effector rod", movement will be erratic and imprecise. The image
+below was taken just before the one above, and was used to diagnose a sticky effector rod:
+
+<a href="https://github.com/firepick1/firenodejs/wiki/images/sticky-precision.png" >
+<img src="https://github.com/firepick1/firenodejs/wiki/images/sticky-precision.png" height=200px >
+</a>
+
+Factory robots with ball joints should 
+<a href=https://www.youtube.com/watch?v=SO0GWeGQ_H0&feature=youtu.be>move freely without sticking</a>.
 
 ### Summary
 When experimenting with non-cartesian machine topologies, you will probably be dealing
