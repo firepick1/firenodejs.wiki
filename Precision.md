@@ -129,8 +129,7 @@ Here is an example of good precision. Note the statistics in the upper left corn
 </a>
 
 If your machine has a "sticky effector rod", movement will be erratic and imprecise. The image
-below was taken just before the one above, and was used to diagnose a sticky 
-<a href=https://github.com/firepick1/FPD-LooseCanon/wiki/3DLC0234a>effector rod</a>:
+below was taken just before the one above, and was used to diagnose a sticky effector rod.
 
 <a href="https://github.com/firepick1/firenodejs/wiki/images/sticky-precision.png" >
 <img src="https://github.com/firepick1/firenodejs/wiki/images/sticky-precision.png" height=200px >
@@ -138,6 +137,8 @@ below was taken just before the one above, and was used to diagnose a sticky
 
 Factory robots with ball joints should 
 <a href=https://www.youtube.com/watch?v=SO0GWeGQ_H0&feature=youtu.be>move freely without sticking</a>.
+In addition, <a href=https://github.com/firepick1/FPD-LooseCanon/wiki/3DLC0234a>dual-spring effector
+rods</a> tend to be more precise than single spring effector rods.
 
 ### Summary
 When experimenting with non-cartesian machine topologies, you will probably be dealing
