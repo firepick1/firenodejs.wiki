@@ -29,6 +29,5 @@ You should calibrate your printer before printing any _firenodejs&trade;_ grid.
 1. Re-print the _XY Calibration Grid_ and verify your printer calibration
 
 IMPORTANT: Mechanical equipment is affected by thermal expansion. This means that you need
-to _calibrate your printer each time you print a grid_. _Firenodejs&trade;_ will
-remember your printer calibration, but that saved calibration may not apply to
-the current printer configuration.
+to _calibrate your printer each time you print a grid_. The saved printer calibration
+values may not apply to the current printer configuration!
