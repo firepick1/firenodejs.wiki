@@ -88,7 +88,8 @@ are lost, which happens whenever the system shuts down.
 <img src="https://github.com/firepick1/firenodejs/wiki/images/SaveROI-images.png" height=200px >
 </a>
 
-1. In the /mesh accordion, click `more...`, then `Reset` to clear grid data
+1. Reboot your Raspberry Pi to clear out all images and cached data
+1. In the /mesh accordion, click `more...`, then `Reset` to clear grid data 
 1. Click <i>Save camera ROI images</i> to create FireKue jobs
 1. Run FireKue jobs (about 30m)
 
