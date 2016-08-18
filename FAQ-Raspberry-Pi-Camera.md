@@ -25,7 +25,7 @@ Lets create a RAM disk with at least 64MB of storage for our images:
 
 ```bash
 sudo mkdir /var/img
-sudo mount -t tmpfs -o 64m tmpfs /var/img
+sudo mount -t tmpfs -o size=64M tmpfs /var/img
 ```
 
 ### Parameters
