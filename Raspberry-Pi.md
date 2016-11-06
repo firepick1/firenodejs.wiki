@@ -1,5 +1,5 @@
 ### Prequisites
-* [Raspbian Jessie](https://www.raspberrypi.org/downloads/raspbian/) (required)
+* [Raspbian Jessie Lite](https://www.raspberrypi.org/downloads/raspbian/) (required)
 * Ethernet connection to your Pi (required)
 * Raspberry Pi converted to headless mode (i.e., no desktop)
 * USB serial cable from Raspberry Pi to FireStep controller (required)
@@ -14,11 +14,10 @@
 **firenodejs**, which has compute intensive tasks both for motion control as 
 well as image processing.
 
-### Raspberry Pi (512MB original)
-The original Raspberry Pi is solid and trusty, even for
-lightweight computer vision processing.
-If you want faster processing, go with the Raspberry Pi 2 model B.
-However, The Raspberry Pi is everywhere, so let's use it!
+### Raspberry Pi (512MB original) DEPRECATED
+With the introduction of the Raspberry Pi 3, we're leaving behind the
+original Raspberry Pi, even though it is solid and trusty.
+Please use a later model...
 
 [Click here to install firenodejs in about an hour](Install)
 
@@ -38,9 +37,16 @@ a faster CPU and twice as much memory as the original Pi.
 
 [Click here to install firenodejs in about 15 minutes](Install) 
 
+### Raspberry Pi 3 Model B
+If you plan on doing lots of computer vision processing, 
+you'll need the power of the Raspberry Pi 3, which outperforms
+Raspberry Pi 2.
+
+[Click here to install firenodejs in about 15 minutes](Install) 
+
 ##### Details
-The same [Raspbian Jessie](https://www.raspberrypi.org/downloads/raspbian/) that
-runs on Raspberry Pi (original) works as expected on the Raspberry Pi 2.
+The same [Raspbian Jessie Lite](https://www.raspberrypi.org/downloads/raspbian/) 
+runs on Raspberry Pi 2 and Raspberry Pi 3.
 
 * **nodejs** will be installed as *node*, which is its normal name
 * **serialport** will be used instead of the FireStep client
