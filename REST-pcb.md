@@ -1,6 +1,6 @@
 
 ### HTTP REST pcb processing service
-The `/pcb` REST service provides and manages information about uploaded PCB file.
+The `/pcb` REST service provides and manages information about uploaded PCB files.
 
 ### Supported Protocols
 ##### :arrow_left: POST `/pcb/file`
