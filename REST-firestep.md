@@ -1,6 +1,9 @@
-### HTTP REST motion control service
+### HTTP REST motion control service (deprecated)
+NOTE: because of the confusion between FireStep and /firestep, this service has been renamed to [/position](REST-position)
+
 The `/firestep` REST service provides access to a 
 [FireStep motion controller](https://github.com/firepick1/FireStep/wiki)
+
 
 ### Supported Protocols
 
